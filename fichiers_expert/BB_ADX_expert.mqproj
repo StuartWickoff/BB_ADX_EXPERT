@@ -1,0 +1,102 @@
+﻿{
+  "platform"    :"mt5",
+  "program_type":"expert",
+  "copyright"   :"David",
+  "version"     :"1.00",
+  "cpu_architecture" :"0",
+  "optimize"    :"1",
+  "fpzerocheck" :"1",
+  "tester_no_cache":"0",
+  "tester_everytick_calculate":"0",
+  "unicode_character_set":"0",
+  "static_libraries":"0",
+
+  "files":
+  [
+    {
+      "path":"BB_ADX_expert.mq5",
+      "compile":true,
+      "relative_to_project":true
+    },
+    {
+      "path":"MQL5\\Include\\BB_ADX_EXPERT\\BB_ADX_expert.mqh",
+      "compile":false,
+      "relative_to_project":false
+    },
+    {
+      "path":"MQL5\\Include\\BB_ADX_EXPERT\\Type.mqh",
+      "compile":false,
+      "relative_to_project":false
+    },
+    {
+      "path":"MQL5\\Include\\BB_ADX_EXPERT\\Tools.mqh",
+      "compile":false,
+      "relative_to_project":false
+    },
+    {
+      "path":"MQL5\\Include\\BB_ADX_EXPERT\\Log.mqh",
+      "compile":false,
+      "relative_to_project":false
+    },
+    {
+      "path":"MQL5\\Include\\BB_ADX_EXPERT\\Alert.mqh",
+      "compile":false,
+      "relative_to_project":false
+    },
+    {
+      "path":"MQL5\\Include\\BB_ADX_EXPERT\\Parameters.mqh",
+      "compile":false,
+      "relative_to_project":false
+    },
+    {
+      "path":"MQL5\\Include\\BB_ADX_EXPERT\\Parameters_public.mqh",
+      "compile":false,
+      "relative_to_project":false
+    },
+    {
+      "path":"MQL5\\Include\\BB_ADX_EXPERT\\Context.mqh",
+      "compile":false,
+      "relative_to_project":false
+    },
+    {
+      "path":"MQL5\\Include\\BB_ADX_EXPERT\\Money.mqh",
+      "compile":false,
+      "relative_to_project":false
+    },
+    {
+      "path":"MQL5\\Include\\BB_ADX_EXPERT\\Visu.mqh",
+      "compile":false,
+      "relative_to_project":false
+    },
+    {
+      "path":"MQL5\\Include\\BB_ADX_EXPERT\\Monitoring.mqh",
+      "compile":false,
+      "relative_to_project":false
+    },
+    {
+      "path":"MQL5\\Include\\BB_ADX_EXPERT\\Broker.mqh",
+      "compile":false,
+      "relative_to_project":false
+    },
+    {
+      "path":"MQL5\\Include\\BB_ADX_EXPERT\\Strategy.mqh",
+      "compile":false,
+      "relative_to_project":false
+    },
+    {
+      "path":"MQL5\\Include\\BB_ADX_EXPERT\\Datas.mqh",
+      "compile":false,
+      "relative_to_project":false
+    },
+    {
+      "path":"MQL5\\Include\\BB_ADX_EXPERT\\Parameters_private.mqh",
+      "compile":false,
+      "relative_to_project":false
+    },
+    {
+      "path":"MQL5\\Include\\BB_ADX_EXPERT\\DST.mqh",
+      "compile":false,
+      "relative_to_project":false
+    }
+  ]
+}
