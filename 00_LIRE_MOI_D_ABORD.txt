@@ -1,0 +1,128 @@
+================================================================================
+                    🎯 RAZOR M5 EA - REFACTORING COMPLET 2026-07-06
+================================================================================
+
+SITUATION :
+  ✅ Votre EA Razor M5 a été complètement refactorisé
+  ✅ Code plus clair, plus lisible, mieux documenté
+  ✅ Prêt pour compiler et tester
+
+CHANGEMENTS CLÉS :
+  ✅ Inputs réorganisés en 8 groupes clairs (au lieu du chaos)
+  ✅ Indicateurs optimisés par version (pas de waste)
+  ✅ PARAM.dta priorité explicitée (config live tuning)
+  ✅ Documentation complète (14 fichiers md)
+  ✅ Code V1/V2 et Razor séparé (maintenabilité)
+
+================================================================================
+                              👉 PAR OÙ COMMENCER?
+================================================================================
+
+OPTION 1 : "Je veux comprendre en 5 minutes"
+  → Ouvrir : RESUME_REFACTORING.md
+
+OPTION 2 : "Je dois tester et compiler"
+  → Ouvrir : CHECKLIST_COMPLETE.md
+  → Suivre les étapes 1-3
+
+OPTION 3 : "Je reprends le projet zéro"
+  → Ouvrir : START_HERE.md
+  → Suivre les sections
+
+OPTION 4 : "Je dois nettoyer les vieux dossiers"
+  → Ouvrir : GUIDE_CLEANUP.md
+  → Exécuter Phase 1 (avant_razor)
+
+================================================================================
+                              📚 FICHIERS CLÉS
+================================================================================
+
+✅ RESUME_REFACTORING.md        → LIRE EN PREMIER! (5 min)
+✅ CHECKLIST_COMPLETE.md         → Étapes à faire
+✅ PRIORITE_PARAM_VS_INPUTS.md   → Comment fonctionne la config
+✅ STRUCTURE_PROJET.md           → Architecture globale
+✅ GUIDE_CLEANUP.md              → Nettoyer dossiers obsolètes
+✅ START_HERE.md                 → Point d'entrée complet
+✅ CHANGEMENTS_EXACTS.md         → Où exactement ça a changé
+✅ INDEX_DOCUMENTATION.md        → Index de tous les fichiers
+
+✏️ BB_ADX_expert.mqh             → Inputs refactorisés (lignes 65-200)
+✏️ Strategy.mqh                  → Indicateurs conditionnés (Config method)
+
+================================================================================
+                            🚀 PROCHAINES ÉTAPES
+================================================================================
+
+1. LIRE (5 min) :
+   → RESUME_REFACTORING.md
+
+2. COMPILER (5 min) :
+   → MetaEditor : BB_ADX_expert.mqh
+   → Vérifier : Pas d'erreurs
+
+3. BACKTEST (30 min) :
+   → Razor M5 V3 sur NAS100 M5
+   → Derniers 3 mois
+   → Vérifier : Pas d'erreurs
+
+4. PAPER TRADING (1 semaine) :
+   → NAS100 M5 live
+   → Monitorer : Pas de crash
+
+5. PRODUCTION (Après ok) :
+   → Argent réel
+   → PARAM.dta bien configuré
+
+================================================================================
+                            ✅ STATUT ACTUEL
+================================================================================
+
+CODE:        ✅ Refactorisé 100%
+TESTS:       ⏳ À faire (vous)
+PRODUCTION:  ⏳ Après tests OK
+
+================================================================================
+                            📞 SI BLOQUÉ
+================================================================================
+
+ERREUR COMPILATION
+  → Lire: CHECKLIST_COMPLETE.md > Étape 1
+
+BACKTEST ÉCHOUE
+  → Lire: PRIORITE_PARAM_VS_INPUTS.md
+
+QUELLE ÉTAPE FAIRE?
+  → Lire: CHECKLIST_COMPLETE.md
+
+COMMENT NETTOYER?
+  → Lire: GUIDE_CLEANUP.md > Phase 1
+
+================================================================================
+                          🎓 POINTS CLÉS RETENUS
+================================================================================
+
+• Razor M5 V3 = Version active (par défaut)
+• V1/V2 = Obsolète mais présent
+• Inputs = 8 groupes clairs
+• Indicateurs = Optimisés par version
+• PARAM.dta = Surcharge risque & horaires
+• Documentation = 14 fichiers (consultable)
+
+================================================================================
+                              ⚡ ACTION IMMÉDIATE
+================================================================================
+
+👉 Ouvrir le fichier : RESUME_REFACTORING.md
+👉 Lire les 5 premières minutes
+👉 Suivre la checklist dans CHECKLIST_COMPLETE.md
+
+C'EST TOUT! 🎯
+
+================================================================================
+
+Version : Razor M5 EA v3 - Refactoring 2026-07-06
+Status : ✅ 100% COMPLET - Ready for testing
+Date : 2026-07-06
+Author : David + GitHub Copilot
+
+================================================================================
